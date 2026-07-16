@@ -28,7 +28,7 @@ export default function List() {
     return (
         <ul className="">
             { listItems.map((item) =>{
-                <ListItem num={item.num} title={item.title} desc={item.desc} key={item.num}/>
+                return <ListItem num={item.num} title={item.title} desc={item.desc} key={item.num}/>
             })}
         </ul>
     )
