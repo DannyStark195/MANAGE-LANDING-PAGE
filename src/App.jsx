@@ -128,10 +128,10 @@ import Main from './Components/Main.jsx'
 function App(){
   return (
     <div id="top" className="bg-repeat-y bg-left font-vietnam text-primary-blue">
-        <div className='container mx-auto max-w-6xl px-3'>
+        {/* <div className='container mx-auto max-w-6xl px-3'> */}
           <Header />
           <Main />
-        </div>
+        {/* </div> */}
     </div>
   )
 }

@@ -27,8 +27,8 @@ export default function Navbar(){
     <nav className={"md:flex justify-between md:w-full"}>
       <ul className="hidden md:flex items-center w-[85%] justify-center gap-6">
         {navLinks.map((link) =>(
-          <li key={link}>
-            <a href="">{link}</a>
+          <li key={link} className="">
+            <a href="" className="hover:text-gray-400 transition-colors duration-200">{link}</a>
             </li>
         ))}
       </ul>

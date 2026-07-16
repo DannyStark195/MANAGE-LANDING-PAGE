@@ -3,8 +3,8 @@ import CtaBtn from './CtaBtn.jsx'
 import List from './List.jsx'
 export default function Main(){
     return(
-        <main className='my-10'>
-            <section className='flex flex-col justify-between items-center px-3 mb-15 md:flex-row-reverse'>
+        <main className='mt-10'>
+            <section className='container mx-auto max-w-6xl px-3 flex flex-col justify-between items-center px-3 mb-15 md:flex-row-reverse'>
                 <div>
                     <img src={illustration} alt="illustration intro" />
                 </div>
@@ -20,7 +20,7 @@ export default function Main(){
                     <CtaBtn />
                 </div>
             </section>
-            <section className='flex flex-col justify-between px-2 md:flex-row'>
+            <section className='container mx-auto max-w-6xl px-3 flex flex-col justify-between px-2 md:flex-row'>
                 <div className='mb-5 text-center md:text-start'>
                     <h2 className='font-bold text-3xl mb-5 lg:5xl'>What's different about Manage?</h2>
                     <p className=' md:w-[65%] lg:w-[70%]'>
@@ -30,7 +30,15 @@ export default function Main(){
                     </p>
                 </div>
                 <List />
-
+            </section>
+            <section>
+                <h2>What they've said</h2>
+            </section>
+            <section className='bg-primary-orange py-12 flex flex-col justify-around items-center gap-10 md:flex-row'>
+                <h2 className='text-white text-5xl text-center font-medium md:text-4xl md:w-[40%] md:text-start'>Simplify how your team works today</h2>
+                <button className={`rounded-4xl text-primary-orange bg-white py-3 px-6 shadow-md cursor-pointer font-medium`}>
+                    Get Started
+                </button>
             </section>
         </main>
     )
