@@ -122,16 +122,16 @@
 // export default App
 
 
-import Header from './Components/Header.jsx'
-import Main from './Components/Main.jsx'
+import Footer from './components/Footer.jsx'
+import Header from './components/Header.jsx'
+import Main from './components/Main.jsx'
 
 function App(){
   return (
     <div id="top" className="bg-repeat-y bg-left font-vietnam text-primary-blue">
-        {/* <div className='container mx-auto max-w-6xl px-3'> */}
           <Header />
           <Main />
-        {/* </div> */}
+          <Footer />
     </div>
   )
 }
