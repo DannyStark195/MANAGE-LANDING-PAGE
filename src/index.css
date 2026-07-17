@@ -125,3 +125,12 @@ code {
 
   --font-vietnam: 'Be Vietnam Pro';
 }
+
+.testimonial-track {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.testimonial-track::-webkit-scrollbar {
+  display: none;
+}

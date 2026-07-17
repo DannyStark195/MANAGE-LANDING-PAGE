@@ -1,4 +1,5 @@
 import illustration from '../assets/images/illustration-intro.svg'
+import Carousel from './Carousel.jsx'
 import CtaBtn from './CtaBtn.jsx'
 import List from './List.jsx'
 export default function Main(){
@@ -33,7 +34,7 @@ export default function Main(){
             </section>
             <section className='flex flex-col items-center justify-center'>
                 <h2 className='text-3xl lg:5xl tracking-wide font-bold'>What they've said</h2>
-                <div></div>
+                <Carousel />
                 <CtaBtn />
             </section>
             <section className='bg-primary-orange py-12 flex flex-col justify-around items-center gap-10 mt-8 md:flex-row'>
