@@ -4,7 +4,7 @@ import List from './List.jsx'
 export default function Main(){
     return(
         <main className='mt-10'>
-            <section className='container mx-auto max-w-6xl px-3 flex flex-col justify-between items-center px-3 mb-15 md:flex-row-reverse'>
+            <section className='container mx-auto max-w-6xl flex flex-col justify-between items-center px-3 mb-15 md:flex-row-reverse'>
                 <div>
                     <img src={illustration} alt="illustration intro" />
                 </div>
@@ -13,17 +13,17 @@ export default function Main(){
                         Bring everyone together to 
                         build better products.
                     </h1>
-                    <p className='my-8 text-gray-400 font-normal lg:w-[70%]'>
+                    <p className='my-8 text-gray-500 font-normal lg:w-[70%]'>
                         Manage makes it simple for software teams to plan day-to-day 
                         tasks while keeping the larger team goals in view.
                     </p>
                     <CtaBtn />
                 </div>
             </section>
-            <section className='container mx-auto max-w-6xl px-3 flex flex-col justify-between px-2 md:flex-row'>
-                <div className='mb-5 text-center md:text-start'>
-                    <h2 className='font-bold text-3xl mb-5 lg:5xl'>What's different about Manage?</h2>
-                    <p className=' md:w-[65%] lg:w-[70%]'>
+            <section className='container mx-auto max-w-6xl flex flex-col justify-between md:flex-row'>
+                <div className='mb-5 text-center md:text-start px-3'>
+                    <h2 className='font-bold text-3xl tracking-wide mb-5 lg:5xl'>What's different about Manage?</h2>
+                    <p className=' md:w-[65%] lg:w-[70%] text-gray-500'>
                         Manage provides all the functionality your team needs, without 
                         the complexity. Our software is tailor-made for modern digital 
                         product teams. 
@@ -31,10 +31,12 @@ export default function Main(){
                 </div>
                 <List />
             </section>
-            <section>
-                <h2>What they've said</h2>
+            <section className='flex flex-col items-center justify-center'>
+                <h2 className='text-3xl lg:5xl tracking-wide font-bold'>What they've said</h2>
+                <div></div>
+                <CtaBtn />
             </section>
-            <section className='bg-primary-orange py-12 flex flex-col justify-around items-center gap-10 md:flex-row'>
+            <section className='bg-primary-orange py-12 flex flex-col justify-around items-center gap-10 mt-8 md:flex-row'>
                 <h2 className='text-white text-5xl text-center font-medium md:text-4xl md:w-[40%] md:text-start'>Simplify how your team works today</h2>
                 <button className={`rounded-4xl text-primary-orange bg-white py-3 px-6 shadow-md cursor-pointer font-medium`}>
                     Get Started

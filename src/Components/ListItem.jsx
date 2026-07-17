@@ -5,7 +5,7 @@ export default function ListItem({num, title, desc}){
                 <div className="px-6 py-[6px] rounded-4xl text-white bg-primary-orange self-start">{num}</div>
                 <h3 className="font-bold text-md md:text-sm lg:text-lg">{title}</h3>
             </div>
-                <p className="lg:ml-22">{desc}</p>
+                <p className="lg:ml-22 text-gray-500">{desc}</p>
         </li>
     )
 }
