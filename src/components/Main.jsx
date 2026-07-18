@@ -37,8 +37,8 @@ export default function Main(){
                 <Carousel />
                 <CtaBtn />
             </section>
-            <section className='bg-primary-orange py-12 flex flex-col justify-around items-center gap-10 mt-8 md:flex-row'>
-                <h2 className='text-white text-5xl text-center font-medium md:text-4xl md:w-[40%] md:text-start'>Simplify how your team works today</h2>
+            <section className='bg-primary-orange py-20 px-8 flex flex-col justify-around items-center gap-5 mt-8 md:flex-row'>
+                <h2 className='text-white text-[2.2rem] font-semibold leading-tight text-center md:text-4xl md:w-[40%] md:text-start'>Simplify how your team works today.</h2>
                 <button className={`rounded-4xl text-primary-orange bg-white py-3 px-6 shadow-md cursor-pointer font-medium`}>
                     Get Started
                 </button>

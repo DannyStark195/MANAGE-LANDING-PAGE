@@ -21,10 +21,10 @@ export default function Form(){
         validateEmail()
     }
     return (
-        <form noValidate className="" onSubmit={handleSubmit}>
+        <form noValidate className="mb-8" onSubmit={handleSubmit}>
             <label htmlFor="email" className="hidden"></label>
             <input type="text" id="email" name="email" placeholder="Updates in your inbox..."
-                    className={`bg-white py-3 px-6 rounded-full mr-3 focus:outline-offset-0 focus:outline-primary-orange ${error? 'text-red-700 border-1 border-solid border-red-700':''}`}
+                    className={`bg-white py-3 px-6 mb-1 rounded-full mr-3 focus:outline-offset-0 focus:outline-primary-orange ${error? 'text-red-700 border-1 border-solid border-red-700':''}`}
                     onChange={handleChange}
                     value={email}
             />
