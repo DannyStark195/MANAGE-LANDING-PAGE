@@ -9,36 +9,36 @@ import pinterestIcon from "../assets/images/icon-pinterest.svg"
 
 export default function Footer(){
     return (
-        <footer className="text-white bg-neutral-gray-950 py-10 flex justify-center md:px-10">
-            <div className="">
+        <footer className="relative text-white bg-neutral-gray-950 pt-10 pb-6 flex flex-col justify-center md:px-10">
+            <div className="lg:flex lg:flex-row-reverse lg:justify-evenly">
                 <Form />
-                <div className="flex justify-around gap-10">
-                    <ul className="flex flex-col gap-3">
-                       <li><a href="">Home</a></li>
-                       <li><a href="">Pricing</a></li>
-                       <li><a href="">Products</a></li>
-                       <li><a href="">About Us</a></li>
+                <div className="flex justify-evenly gap-20 mb-10">
+                    <ul className="flex flex-col gap-4 text-sm">
+                       <li><a href="" className="hover:text-primary-orange transition-colors duration-300">Home</a></li>
+                       <li><a href="" className="hover:text-primary-orange transition-colors duration-300">Pricing</a></li>
+                       <li><a href="" className="hover:text-primary-orange transition-colors duration-300">Products</a></li>
+                       <li><a href="" className="hover:text-primary-orange transition-colors duration-300">About Us</a></li>
                     </ul>
-                    <ul className="flex flex-col gap-3">
-                        <li><a href="">Careers</a></li>
-                        <li><a href="">Community</a></li>
-                        <li><a href="">Privacy Policy</a></li>
+                    <ul className="flex flex-col gap-4">
+                        <li><a href="" className="hover:text-primary-orange transition-colors duration-300">Careers</a></li>
+                        <li><a href="" className="hover:text-primary-orange transition-colors duration-300">Community</a></li>
+                        <li><a href="" className="hover:text-primary-orange transition-colors duration-300">Privacy Policy</a></li>
                     </ul>
                 </div>
-                <div>
-                    <div className="flex justify-center gap-4">
-                        <a href="" className="md:w-[100px] h-[30px]"><img src={facebookIcon} alt="Facebook link" className="w-full h-full"/></a>
-                        <a href="" className="md:w-[100px] h-[30px]"><img src={youtubeIcon} alt="Youtube link" className="w-full h-full"/></a>
-                        <a href="" className="md:w-[100px] h-[30px]"><img src={twitterIcon} alt="Twitter link" className="w-full h-full"/></a>
-                        <a href="" className="md:w-[100px] h-[30px]"><img src={pinterestIcon} alt="Pintrest link" className="w-full h-full"/></a>
-                        <a href="" className="md:w-[100px] h-[30px]"><img src={instagramIcon} alt="Instagram link" className="w-full h-full"/></a>
+                <div className="flex flex-col justify-between items-center h-[100px] lg:flex-col-reverse">
+                    <div className="flex justify-center gap-8 lg:gap-4">
+                        <a href="" className="md:w-[100px] h-[30px] md:w-auto md:h-auto"><img src={facebookIcon} alt="Facebook link" className="w-full h-full"/></a>
+                        <a href="" className="md:w-[100px] h-[30px] md:w-auto md:h-auto"><img src={youtubeIcon} alt="Youtube link" className="w-full h-full"/></a>
+                        <a href="" className="md:w-[100px] h-[30px] md:w-auto md:h-auto"><img src={twitterIcon} alt="Twitter link" className="w-full h-full"/></a>
+                        <a href="" className="md:w-[100px] h-[30px] md:w-auto md:h-auto"><img src={pinterestIcon} alt="Pintrest link" className="w-full h-full"/></a>
+                        <a href="" className="md:w-[100px] h-[30px] md:w-auto md:h-auto"><img src={instagramIcon} alt="Instagram link" className="w-full h-full"/></a>
                     </div>
                     <div className="flex items-center">
                         <img src={logo} alt="logo" />
                     </div>
                 </div>
-                <p>Copyright 2020. All Rights Reserved</p>
             </div>
+            <p className="text-gray-400 text-sm text-center mt-11 lg:absolute right-[18%]">Copyright 2020. All Rights Reserved</p>
         </footer>
     )
 }

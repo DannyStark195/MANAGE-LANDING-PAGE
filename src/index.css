@@ -121,7 +121,9 @@ code {
   --color-primary-blue: hsl(228, 39%, 23%);
   --color-neutral-gray-950: hsl(233, 12%, 13%);
   --color-neutral-gray-50: hsl(0, 0%, 98%);
-  --color-neutral-orange-50: hsl(13, 100%, 96%);
+  --color-neutral-orange-50: hsl(13, 100%, 75%);
+  /* --color-neutral-orange-50: hsl(13, 100%, 96%); */
+
 
   --font-vietnam: 'Be Vietnam Pro';
 }
