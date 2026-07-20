@@ -29,7 +29,7 @@ export default function Form(){
                     value={email}
             />
             <CtaBtn content={"Go"} onClick={handleSubmit}/>
-            <p className={error?"text-red-500 italic block text-sm ml-3 mt-1":"hidden"}>Please inset a valid email</p>
+            <p className={error?"text-red-500 lg:text-start italic block text-sm ml-3 mt-1":"hidden"}>Please inset a valid email</p>
         </form>
     )
 }

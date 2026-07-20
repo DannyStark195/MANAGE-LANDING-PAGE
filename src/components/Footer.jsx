@@ -39,6 +39,10 @@ export default function Footer(){
                 </div>
             </div>
             <p className="text-gray-400 text-sm text-center mt-11 lg:absolute right-[18%]">Copyright 2020. All Rights Reserved</p>
+            <div className="text-gray-400 text-[0.65rem] text-center mt-4  md:w-full">
+                Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" className="hover:text-primary-orange transition-colors duration-200">Frontend Mentor</a>.
+                <span className="block mt-1 lg:inline"> Coded by <a href="https://github.com/DannyStark195" className="hover:text-primary-orange transition-colors duration-200">Danny Stark</a>.</span>
+            </div>
         </footer>
     )
 }

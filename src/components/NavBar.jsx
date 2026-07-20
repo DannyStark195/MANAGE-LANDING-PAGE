@@ -15,7 +15,7 @@ export default function Navbar(){
   }
 
   useEffect(() =>{
-    const desktop = window.matchMedia("(min-width: 768px)")
+    const desktop = window.matchMedia("(min-width: 1024px)")
     const handleDesktopResize = () =>{
       if (desktop.matches) setMenuOpen(false)
     }
@@ -24,15 +24,15 @@ export default function Navbar(){
     return () => desktop.removeEventListener("change", handleDesktopResize)
   })
   return (
-    <nav className={"md:flex justify-between md:w-full"}>
-      <ul className="hidden md:flex items-center w-[85%] justify-center gap-6">
+    <nav className={"lg:flex justify-between lg:w-full"}>
+      <ul className="hidden lg:flex items-center w-[85%] justify-center gap-6">
         {navLinks.map((link) =>(
           <li key={link} className="">
             <a href="" className="hover:text-gray-400 transition-colors duration-200">{link}</a>
             </li>
         ))}
       </ul>
-      <div className="z-20 md:hidden" onClick={toggleMenu}>
+      <div className="z-20 lg:hidden" onClick={toggleMenu}>
         {menuOpen? 
           <img src={closeIcon} alt="close menu button" />
           :
@@ -40,11 +40,11 @@ export default function Navbar(){
         }
       </div>
 
-      <CtaBtn className="hidden md:block"/>
+      <CtaBtn className="hidden lg:block"/>
       {menuOpen &&  (
-        <div className="min-h-screen bg-black/40 w-full z-10 fixed inset-0 md:hidden" onClick={closeMenu}>
-          <div className="bg-white absolute right-6 left-6 top-20 shadow-lg py-6 mt-5 md:hidden"> 
-            <ul className="flex flex-col justify-center items-center gap-5 md:hidden">
+        <div className="min-h-screen bg-black/40 w-full z-10 fixed inset-0 lg:hidden" onClick={closeMenu}>
+          <div className="bg-white absolute right-6 left-6 top-20 shadow-lg py-6 mt-5 lg:hidden"> 
+            <ul className="flex flex-col justify-center items-center gap-5 lg:hidden">
               {navLinks.map((link) =>(
                 <li key={link} className="font-bold">
                   <a href="" onClick={closeMenu}>{link}</a>

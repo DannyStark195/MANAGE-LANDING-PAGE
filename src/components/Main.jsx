@@ -2,10 +2,12 @@ import illustration from '../assets/images/illustration-intro.svg'
 import Carousel from './Carousel.jsx'
 import CtaBtn from './CtaBtn.jsx'
 import List from './List.jsx'
+
+
 export default function Main(){
     return(
         <main className='mt-10'>
-            <section className='container mx-auto max-w-6xl flex flex-col justify-between items-center px-3 mb-15 md:flex-row-reverse'>
+            <section className='relative container mx-auto max-w-6xl flex flex-col justify-between items-center px-3 mb-15 md:flex-row-reverse'>
                 <div>
                     <img src={illustration} alt="illustration intro" />
                 </div>
@@ -37,9 +39,9 @@ export default function Main(){
                 <Carousel />
                 <CtaBtn />
             </section>
-            <section className='bg-primary-orange py-20 px-8 flex flex-col justify-around items-center gap-5 mt-8 md:flex-row'>
+            <section className="bg-primary-orange bg-[url('/src/assets/images/bg-simplify-section-desktop.svg')] bg-center bg-cover bg-no-repeat py-20 px-8 flex flex-col justify-around items-center gap-5 mt-8 max-md:bg-[url('/src/assets/images/bg-simplify-section-mobile.svg')] max-md:bg-left max-md:bg-[length:auto_100%] md:flex-row">
                 <h2 className='text-white text-[2.2rem] font-semibold leading-tight text-center md:text-4xl md:w-[40%] md:text-start'>Simplify how your team works today.</h2>
-                <button className={`rounded-4xl text-primary-orange bg-white py-3 px-6 shadow-lg cursor-pointer font-medium hover:text-neutral-orange-50 duration-300 transition-colors`}>
+                <button className={`rounded-4xl text-primary-orange bg-white py-3 px-6 shadow-lg cursor-pointer font-medium hover:text-neutral-orange-100 duration-300 transition-colors`}>
                     Get Started
                 </button>
             </section>
